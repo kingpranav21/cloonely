@@ -1,0 +1,25 @@
+{
+  "name": "clooney-asana-clone",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "agent:scrape": "node agent/scrapeAsana.js",
+    "agent:generate": "node agent/generateComponents.js",
+    "agent:run": "npm run agent:scrape && npm run agent:generate",
+    "agent:list-models": "node agent/listGeminiModels.js",
+    "web:dev": "cd web && npm run dev",
+    "web:build": "cd web && npm run build",
+    "web:preview": "cd web && npm run preview",
+    "test": "npx playwright test -c tests/playwright.config.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.11.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.0.0"
+  }
+}
+
+

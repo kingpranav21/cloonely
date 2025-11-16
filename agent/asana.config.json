@@ -1,0 +1,25 @@
+{
+  "baseUrl": "https://app.asana.com",
+  "pages": [
+    {
+      "name": "home",
+      "url": "https://app.asana.com/0/home/0",
+      "outputComponent": "web/src/pages/AsanaHome.jsx"
+    },
+    {
+      "name": "projects",
+      "url": "https://app.asana.com/0/projects/0",
+      "outputComponent": "web/src/pages/AsanaProjects.jsx"
+    },
+    {
+      "name": "tasks",
+      "url": "https://app.asana.com/0/my_tasks/0",
+      "outputComponent": "web/src/pages/AsanaTasks.jsx"
+    }
+  ],
+  "artifacts": {
+    "rawDir": "artifacts/raw",
+    "screenshotsDir": "artifacts/screenshots/asana"
+  }
+}
+
